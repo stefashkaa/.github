@@ -1,4 +1,4 @@
-**Hello! I’m Stefan.** I’m a software development engineer and technical founder.
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/stefashkaa/.github/main/assets/brand/monogram-small-white.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stefashkaa/.github/main/assets/brand/monogram-small-black.svg"><img src="https://raw.githubusercontent.com/stefashkaa/.github/main/assets/brand/monogram-small-black.svg" alt="" width="20" height="20" align="absmiddle"></picture>&nbsp; **Hello! I’m Stefan.** I’m a software development engineer and technical founder.
 
 - **Frontend engineering** · My primary focus, including application architecture and a company-wide design system I created.
 - **Technical leadership** · Built and led a frontend department, hired and mentored engineers.
